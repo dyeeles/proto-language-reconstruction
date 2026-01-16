@@ -1,0 +1,579 @@
+concept,spanish,italian,french,portuguese,latin
+I,jo,io,ʒə,ew,ˈe.ɡo
+you (singular),tu,tu,ty,tu,tu
+he,el,ˈlu.i,il,ˈe.li,ˈil.le
+we,noˈso.tɾos,noi,nu,nɔʃ,nos
+you (plural),boˈso.tɾos,voi,vu,vɔʃ,vos
+they,ˈe.ʎos,ˈlo.ro,il,ˈe.liʃ,ˈil.li
+this,ˈes.te,ˈkwes.to,sə,ˈeʃ.tɨ,ˈhik
+that,ˈe.se,ˈkwel.lo,sə,ˈe.sɨ,ˈil.le
+here,aˈki,ˈkwi,i.si,ɐˈki,hik
+there,aˈʎi,li,la,ɐˈli,ˈil.lik
+who,kjen,ki,ki,kẽ,kwis
+what,ke,ke,kwa,kɨ,kwid
+where,ˈdon.de,ˈdo.ve,u,ˈõ.dɨ,ˈu.bi
+when,ˈkwan.do,ˈkwan.do,kɑ̃,ˈkwɐ̃.du,ˈkwan.do
+how,ˈko.mo,ˈko.me,kɔ.mɑ̃,ˈko.mu,ˈkwo.mo.do
+not,no,non,nɔ̃,nɐ̃w̃,non
+all,ˈto.do,ˈtut.to,tu,ˈto.du,ˈom.nis
+many,ˈmu.tʃos,ˈmol.ti,boku,ˈmũj.tuʃ,ˈmul.ti
+some,alˈɡu.nos,alˈku.ni,kɛl.kə,alˈɡũʃ,ˈa.li.kwi
+few,ˈpo.kos,ˈpo.ki,pø,ˈpo.kuʃ,ˈpau.ki
+other,ˈo.tɾo,ˈal.tro,otʁ,ˈow.tɾu,ˈa.li.us
+one,ˈu.no,ˈu.no,œ̃,ũ,ˈu.nus
+two,dos,ˈdu.e,dø,dojʃ,ˈdu.o
+three,tɾes,tre,tʁwa,tɾeʃ,trɛs
+four,ˈkwa.tɾo,ˈkwat.tro,katʁ,ˈkwa.tɾu,ˈkwat.tuor
+five,ˈθiŋ.ko,ˈtʃiŋ.kwe,sɛ̃k,ˈsĩ.ku,ˈkwiŋ.kwe
+big,ˈgɾan.de,ˈgran.de,ɡʁɑ̃,ˈɡɾɐ̃.dɨ,ˈgran.dis
+long,ˈlaɾ.go,ˈluŋ.go,lɔ̃,ˈlõ.ɡu,ˈlɔŋ.gus
+wide,ˈan.tʃo,ˈlar.go,laʁʒ,ˈlaɾ.ɡu,ˈla.tus
+thick,ɡɾweˈso,ˈspes.so,e.pɛ,ɡɾoˈso,ˈkras.sus
+heavy,peˈsa.do,peˈzan.te,luʁ,pɨˈza.du,ˈgra.wis
+small,peˈke.ɲo,ˈpik.ko.lo,pə.ti,pɨˈke.nu,ˈpar.wus
+short,ˈkoɾ.to,ˈkoɾ.to,kuʁ,ˈkuɾ.tu,ˈbɾɛ.wis
+narrow,esˈtɾe.tʃo,ˈstret.to,e.tʁwa,esˈtɾej.tu,anˈgus.tus
+thin,delˈga.do,ˈsot.ti.le,mɛ̃s,ˈfĩ.nu,ˈtɛn.wis
+woman,muˈxeɾ,ˈdɔn.na,fam,muˈʎɛɾ,muˈli.ɛr
+man (adult male),ˈom.bɾe,ˈwɔ.mo,ɔm,ˈo.mẽ,ˈho.mo
+man (human being),ˈom.bɾe,ˈwɔ.mo,ɔm,ˈo.mẽ,ˈho.mo
+child,ˈni.ɲo,bamˈbi.no,ɑ̃.fɑ̃,kɾiˈɐ̃.sɐ,ˈpu.ɛr
+wife,esˈpo.sa,ˈmɔʎ.ʎe,e.puz,esˈpo.zɐ,ˈuk.sɔr
+husband,maˈɾi.do,maˈɾi.to,ma.ʁi,mɐˈɾi.du,ˈma.ri.tus
+mother,ˈma.dɾe,ˈma.dre,mɛʁ,mɐ̃j,ˈma.tɛr
+father,ˈpa.dɾe,ˈpa.dre,pɛʁ,paj,ˈpa.tɛr
+animal,aniˈmal,aniˈma.le,ani.mo,ɐniˈmał,aniˈmal
+fish,peθ,ˈpe.ʃe,pwa.sɔ̃,ˈpaj.ʃɨ,ˈpis.kis
+bird,ˈpa.xa.ɾo,utˈtʃɛl.lo,wa.zo,ˈpa.sɐ.ɾu,ˈa.wis
+dog,ˈpe.ro,ˈka.ne,ʃjɛ̃,kɐ̃w̃,ˈka.nis
+louse,ˈpjo.xo,ˈpidːjo,pu,ˈpjo.ʎu,ˈpe.dik.ku.lus
+snake,serˈpjen.te,serˈpɛn.te,sɛʁ.pɑ̃,sɛɾˈpẽ.tɨ,ˈsɛr.pɛns
+worm,ɡuˈsa.no,ˈvɛr.me,vɛʁ,ˈvɛɾ.mɨ,ˈvɛr.mis
+tree,ˈaɾ.bol,ˈal.be.ro,aʁbʁ,ˈaɾ.vɔ.ɾɨ,ˈaɾ.bɔr
+forest,ˈbos.ke,ˈbos.ko,fɔ.ʁɛ,ˈbɔʃ.kɨ,ˈsil.wa
+stick,ˈpa.lo,baˈstɔ.ne,ba.tɔ̃,ˈpaw,ˈba.ku.lum
+fruit,ˈfɾu.ta,ˈfrut.to,fʁɥi,ˈfɾu.tɐ,ˈfruk.tus
+seed,seˈmi.ʎa,ˈse.me,ɡʁɛn,sɨˈmẽ.tɨ,ˈse.mɛn
+leaf,ˈo.xa,ˈfɔʎ.ʎa,fœj,ˈfo.ʎɐ,ˈfɔ.li.um
+root,raˈiθ,raˈdi.tʃe,ʁa.sin,ʁɐˈiʃ,ˈra.diks
+bark (of a tree),korˈte.θa,ˈkɔr.tʃa,e.kɔʁs,ˈkaʃ.kɐ,ˈkɔr.tɛks
+flower,floɾ,fjoˈre,flœʁ,floɾ,flos
+grass,ˈjeɾ.ba,ˈɛr.ba,ɛʁb,ˈɛɾ.vɐ,ˈhɛr.ba
+rope,ˈkweɾ.da,ˈkɔr.da,kɔʁd,ˈkɔɾ.dɐ,ˈfuː.nis
+skin,ˈpjel,ˈpɛl.le,po,ˈpɛ.li,ˈpɛl.lis
+meat,ˈkaɾ.ne,ˈkaɾ.ne,vjɑ̃d,ˈkaɾ.nɨ,kaɾo
+blood,ˈsaŋ.gɾe,ˈsaŋ.gwe,sɑ̃,ˈsɐ̃.ɡɨ,ˈsaŋ.gwis
+bone,ˈwe.so,ˈɔs.so,ɔs,ˈo.su,ɔs
+fat (noun),ˈgɾa.sa,ˈgɾas.so,ɡʁɛs,ɡoɾˈdu.ɾɐ,ˈa.dɛps
+egg,ˈwe.βo,ˈwɔ.vo,œf,ˈo.vu,ˈo.wum
+horn,ˈkweɾ.no,ˈkɔr.no,kɔʁn,ˈkɔɾ.nu,ˈkɔr.nu
+tail,ˈko.la,ˈko.da,kø,ˈka.wdɐ,ˈkau.da
+feather,ˈplu.ma,ˈpju.ma,plym,ˈplu.mɐ,ˈplu.ma
+hair,peˈlo,kaˈpɛl.li,ʃə.vø,kɐˈbe.lu,ˈka.pil.lus
+head,kaˈbe.θa,ˈtɛs.ta,tɛt,kɐˈbe.sɐ,ˈka.put
+ear,oˈɾe.xa,oˈrek.kjo,ɔ.ʁɛj,oˈɾe.ʎɐ,auˈɾis
+eye,ˈo.xo,ˈɔk.kjo,œj,ˈo.ʎu,ˈɔ.ku.lus
+nose,naˈɾiθ,ˈna.so,ne,naˈɾiʃ,ˈna.sus
+mouth,ˈbo.ka,ˈbok.ka,buʃ,ˈbo.kɐ,ˈbuk.ka
+tooth,ˈdjen.te,ˈdɛn.te,dɑ̃,ˈdẽ.tɨ,dɛns
+tongue (organ),ˈlen.gwa,ˈliŋ.gwa,lɑ̃ɡ,ˈlĩ.ɡwɐ,ˈliŋ.gwa
+fingernail,ˈu.ɲa,ˈuŋ.gja,ɔ̃ɡl,ˈu.ɲɐ,ˈuŋ.gwis
+foot,pje,ˈpjɛ.de,pje,pɛ,pɛs
+leg,ˈpjeɾ.na,ˈgam.ba,ʒɑ̃b,ˈpɛɾ.nɐ,kɾus
+knee,roˈdi.ʎa,ʤiˈnɔk.kjo,ʒə.nu,ʒoˈe.ʎu,ˈge.nu
+hand,ˈma.no,ˈma.no,mɛ̃,mɐ̃w̃,ˈma.nus
+wing,ˈa.la,ˈa.la,ɛl,ˈa.zɐ,ˈa.la
+belly,βjenˈtɾe,ˈvɛn.tre,vɑ̃tʁ,ˈvẽ.tɾɨ,ˈvɛn.tɛr
+guts,tɾiˈpas,buˈdɛl.la,ɑ̃.tʁaj,tɾiˈpɐʃ,ˈin.tɛs.ti.na
+neck,ˈkwe.ʎo,ˈkɔl.lo,ku,pɨsˈko.su,ˈkɔl.lum
+back,esˈpal.da,ˈskje.na,do,koʃˈtɐʃ,ˈdɔr.sum
+breast,ˈpe.tʃo,ˈpɛt.to,pwa.tʁin,ˈpej.tu,ˈpɛk.tus
+heart,koɾaˈθon,ˈkwɔ.re,kœʁ,koɾɐˈsɐ̃w̃,kɔr
+liver,ˈi.ɡa.do,ˈfe.ɡa.to,fwa,ˈfĩ.ɡɐ.du,ˈje.kuɾ
+to drink,beˈβeɾ,ˈbe.ve.ɾe,bwaʁ,bɨˈbeɾ,ˈbi.be.ɾe
+to eat,koˈmeɾ,manˈʤa.ɾe,mɑ̃.ʒe,koˈmeɾ,ˈe.de.ɾe
+to bite,moɾˈdeɾ,ˈmɔr.de.ɾe,mɔʁdʁ,moɾˈdeɾ,ˈmɔr.de.ɾe
+to suck,tʃuˈpaɾ,sutˈtʃa.ɾe,sy.se,ʃuˈpaɾ,ˈsu.ge.ɾe
+to spit,eskuˈpiɾ,spuˈta.ɾe,kʁa.ʃe,kusˈpiɾ,ˈspue.ɾe
+to vomit,βomiˈtaɾ,voˈmi.ta.ɾe,vɔ.miʁ,voˈmi.taɾ,ˈvo.me.ɾe
+to blow,soˈplaɾ,sɔfˈfja.ɾe,suf.le,soˈpɾaɾ,ˈfla.ɾe
+to breathe,ɾespiˈɾaɾ,ɾespiˈɾa.ɾe,ʁɛs.pi.ʁe,ʁɨʃpiˈɾaɾ,ˈspi.ɾa.ɾe
+to laugh,reˈiɾ,ˈɾi.de.ɾe,ʁiʁ,ʁiɾ,ˈɾi.de.ɾe
+to see,βeɾ,veˈde.ɾe,vwaʁ,vɛɾ,wiˈde.ɾe
+to hear,oˈiɾ,uˈdi.ɾe,ɑ̃.tɑ̃dʁ,oˈviɾ,auˈdi.ɾe
+to know,saˈβeɾ,saˈpe.ɾe,sa.vwaʁ,sɐˈbeɾ,ˈska.pe.ɾe
+to think,penˈsaɾ,penˈsa.ɾe,pɑ̃.se,pẽˈsaɾ,koˈgi.ta.ɾe
+to smell,oleɾ,odoˈɾa.ɾe,sɑ̃.tiʁ,ʃejˈɾaɾ,odoˈɾa.ɾi
+to fear,teˈmeɾ,teˈme.ɾe,kʁɛ̃dʁ,tɨˈmeɾ,tiˈme.ɾe
+to sleep,doɾˈmiɾ,doɾˈmi.ɾe,dɔʁ.miʁ,doɾˈmiɾ,doɾˈmi.ɾe
+to live,biˈβiɾ,ˈvi.ve.ɾe,vivʁ,viˈveɾ,ˈvi.we.ɾe
+to die,moˈɾiɾ,moˈɾi.ɾe,mu.ʁiʁ,moˈʁeɾ,ˈmo.ɾi
+to kill,maˈtaɾ,utʃˈtʃi.de.ɾe,ty.e,mɐˈtaɾ,okˈki.de.ɾe
+to fight,peˈle.aɾ,lotˈta.ɾe,sə.batʁ,luˈtaɾ,ˈpuŋ.na.ɾe
+to hunt,kaˈθaɾ,katʃˈtʃa.ɾe,ʃa.se,kɐˈsaɾ,weˈna.ɾi
+to hit,golpeˈaɾ,kolˈpi.ɾe,fʁa.pe,bɐˈteɾ,ˈfe.ɾi.ɾe
+to cut,koɾˈtaɾ,taʎˈʎa.ɾe,ku.pe,koɾˈtaɾ,ˈka.de.ɾe
+to split,paɾˈtiɾ,fenˈde.ɾe,fɑ̃dʁ,pɐɾˈtiɾ,ˈfin.de.ɾe
+to stab,apuɲaˈlaɾ,puɲaˈla.ɾe,pwa.ɲaɾ.de,ɐpuɲɐˈlaɾ,ˈpuŋ.ge.ɾe
+to scratch,ɾasˈkaɾ,gɾafˈfja.ɾe,ɡʁa.te,kɔˈsaɾ,ˈska.be.ɾe
+to dig,kaˈβaɾ,skaˈva.ɾe,kʁø.ze,kɐˈvaɾ,ˈfo.de.ɾe
+to swim,naˈdaɾ,nwoˈta.ɾe,na.ʒe,nɐˈdaɾ,ˈna.ɾe
+to fly,boˈlaɾ,voˈla.ɾe,vɔ.le,voˈaɾ,woˈla.ɾe
+to walk,kamiˈnaɾ,kamːiˈna.ɾe,maʁ.ʃe,kɐmiˈɲaɾ,ambuˈla.ɾe
+to come,beˈniɾ,veˈni.ɾe,və.niʁ,viɾ,weˈni.ɾe
+to lie (as in a bed),akoˈstaɾ.se,sdɾaˈjaɾ.si,sə.ku.ʃe,dɐjˈtaɾ.sɨ,jaˈke.ɾe
+to sit,senˈtaɾ.se,seˈdeɾ.si,sa.swaʁ,sẽˈtaɾ.sɨ,seˈde.ɾe
+to stand,estaɾ.de.ˈpje,ˈsta.ɾe.in.ˈpjɛ.di,ɛtʁ.də.bu,fiˈkaɾ.dɨ.pɛ,ˈsta.ɾe
+to turn (intransitive),ʤiˈɾaɾ,ʤiˈɾa.ɾe,tuʁ.ne,ʒiˈɾaɾ,werˈte.ɾe
+to fall,kaˈeɾ,kaˈde.ɾe,tɔ̃.be,kɐˈiɾ,ˈka.de.ɾe
+to give,daɾ,ˈda.ɾe,dɔ.ne,daɾ,ˈda.ɾe
+to hold,teneɾ,teˈne.ɾe,tə.niʁ,tɛɾ,teˈne.ɾe
+to squeeze,apɾeˈtaɾ,stɾinˈʤe.ɾe,pʁɛ.se,ɐpɛɾˈtaɾ,pɾeˈme.ɾe
+to rub,fɾoˈtaɾ,sfɾeˈɡa.ɾe,fʁɔ.te,ɛsfɾɨˈɡaɾ,ˈfɾi.ka.ɾe
+to wash,laˈβaɾ,laˈva.ɾe,la.ve,lɐˈvaɾ,laˈwa.ɾe
+to wipe,limˈpjaɾ,puˈli.ɾe,ɛ.sɥi.je,lĩˈpaɾ,ˈteɾ.ge.ɾe
+to pull,tiˈɾaɾ,tiˈɾa.ɾe,ti.ʁe,puˈʃaɾ,ˈtɾa.he.ɾe
+to push,empuˈxaɾ,spinˈʤe.ɾe,pu.se,ẽpuˈʃaɾ,ˈpɛl.le.ɾe
+to throw,tiˈɾaɾ,ɡetˈta.ɾe,ʒə.te,ɐtiˈɾaɾ,jakˈta.ɾe
+to tie,ataɾ,leˈɡa.ɾe,li.e,ɐˈmaʁɐɾ,liˈɡa.ɾe
+to sew,koseɾ,kuˈtʃi.ɾe,kudʁ,koˈzeɾ,ˈsue.ɾe
+to count,kontaɾ,konˈta.ɾe,kɔ̃.te,kõˈtaɾ,ˈnu.me.ɾa.ɾe
+to say,deˈθiɾ,ˈdi.ɾe,diʁ,diˈzeɾ,ˈdi.ke.ɾe
+to sing,kanˈtaɾ,kanˈta.ɾe,ʃɑ̃.te,kɐ̃ˈtaɾ,ˈka.ne.ɾe
+to play,xuˈɡaɾ,ʤwoˈka.ɾe,ʒu.e,ʒuˈɡaɾ,ˈlu.de.ɾe
+to float,floˈtaɾ,ɡalːedˈʤa.ɾe,flɔ.te,fluˈtwaɾ,ˈflu.i.ta.ɾe
+to flow,fluˈiɾ,ˈflue.ɾe,ku.le,fluˈiɾ,ˈflu.e.ɾe
+to freeze,konxeˈlaɾ,ʤeˈla.ɾe,ʒə.le,kõʒɨˈlaɾ,ˈge.la.ɾe
+to swell,intʃaɾ,ɡɔnˈfja.ɾe,ɡɔ̃.fle,ĩˈʃaɾ,tuˈme.ɾe
+sun,sol,ˈso.le,sɔ.lɛj,sɔl,sɔl
+moon,ˈlu.na,ˈlu.na,lyn,ˈlu.ɐ,ˈlu.na
+star,esˈtɾe.ʎa,ˈstel.la,e.twal,esˈtɾe.lɐ,ˈstel.la
+water,ˈa.ɣwa,ˈak.kwa,o,ˈa.ɡwɐ,ˈak.wa
+rain,ˈʎu.βja,ˈpjɔdːʒa,plɥi,ˈʃu.vɐ,ˈplui.a
+river,ˈri.o,ˈfju.me,ʁi.vjɛʁ,ˈʁi.u,ˈflu.men
+lake,ˈla.ɡo,ˈla.ɡo,lak,ˈla.ɡu,ˈla.kus
+sea,maɾ,ˈma.ɾe,mɛʁ,maɾ,ˈma.ɾe
+salt,sal,ˈsa.le,sɛl,sal,sal
+stone,ˈpje.dɾa,ˈpjɛ.tra,pjɛʁ,ˈpe.dɾɐ,ˈpɛ.tra
+sand,aˈɾe.na,ˈsab.bja,sabl,ɐˈɾej.ɐ,haˈɾe.na
+dust,ˈpol.βo,ˈpɔl.ve.ɾe,pu.sjɛʁ,pɔ,ˈpul.wis
+earth,ˈtje.ra,ˈtɛr.ra,tɛʁ,ˈtɛ.ʁɐ,ˈtɛr.ɾa
+cloud,ˈnu.βe,ˈnu.vo.la,ny.aʒ,ˈnu.vẽ,ˈnu.bɛs
+fog,ˈnje.βla,ˈneb.bja,bʁu.jaʁ,nɨˈvow.ɐ,ˈne.bu.la
+sky,ˈθje.lo,ˈtʃɛ.lo,sjɛl,sɛw,ˈkae.lum
+wind,ˈβjen.to,ˈvɛn.to,vɑ̃,ˈvẽ.tu,ˈvɛn.tus
+snow,ˈnje.βe,ˈne.ve,nɛʒ,ˈne.vi,niks
+ice,ˈje.lo,ˈɡjatːʃo,ɡlas,ˈɡe.lu,ˈgla.ki.ɛs
+smoke,ˈu.mo,ˈfu.mo,fy.me,ˈfu.mu,ˈfu.mus
+fire,ˈfwe.ɣo,ˈfwɔ.ko,fø,ˈfo.ɡu,ˈfɔ.kus
+ash,θeˈni.θa,ˈtʃe.ne.ɾe,sɑ̃dʁ,siˈnzɐ,ˈki.nis
+to burn,keˈmaɾ,bɾuˈtʃa.ɾe,bʁy.le,kɐjˈmaɾ,ˈu.ɾe.ɾe
+road,kaˈmi.no,ˈstɾa.da,ʃə.mɛ̃,kɐˈmi.ɲu,ˈwi.a
+mountain,monˈta.ɲa,monˈta.ɲa,mɔ̃.taɲ,mõˈtɐ.ɲɐ,mɔns
+red,ˈro.xo,ˈrɔs.so,ʁuʒ,ˈʁo.ʃu,ˈru.ber
+green,ˈbeɾ.de,ˈvɛr.de,vɛʁ,ˈvɛɾ.dɨ,ˈwi.ɾi.dis
+yellow,amaˈɾi.ʎo,ˈʤal.lo,ʒon,ɐmɐˈɾe.lu,ˈflawus
+white,ˈblan.ko,ˈbjaŋ.ko,blɑ̃,ˈbɾɐ̃.ku,ˈal.bus
+black,ˈne.ɣɾo,ˈne.ro,nwaʁ,ˈne.ɡɾu,ˈni.ger
+night,ˈno.tʃe,ˈnɔt.te,nɥi,ˈnoj.tɨ,nɔks
+day,ˈdi.a,ˈʤoɾ.no,ʒuʁ,ˈdi.ɐ,ˈdi.ɛs
+year,ˈa.ɲo,ˈan.no,ɑ̃.ne,ˈɐ.nu,ˈan.nus
+warm,kaˈljen.te,ˈkal.do,ʃo,ˈkẽ.tɨ,ˈkal.i.dus
+cold,ˈfɾi.o,ˈfɾɛd.do,fʁwa,ˈfɾi.u,ˈfɾi.gi.dus
+full,ˈʎe.no,ˈpje.no,plɛ̃,ˈʃɛj.u,ˈple.nus
+new,ˈnwe.βo,ˈnwɔ.vo,nø.vɔ,ˈno.vu,ˈnɔ.wus
+old,ˈβje.xo,ˈvɛk.kjo,vjø,ˈve.ʎu,ˈwɛ.tus
+good,ˈbwe.no,ˈbwɔ.no,bɔ̃,bõ,ˈbɔ.nus
+bad,ˈma.lo,ˈkat.ti.vo,mo.vɛ,maw,ˈma.lus
+rotten,poˈdɾi.do,ˈmaɾ.tʃo,pu.ʁi,podɾɨ,ˈpu.tri.dus
+dirty,ˈsu.θjo,ˈspɔɾ.ko,sal,ˈsuʒ.u,ˈfoe.dus
+straight,ˈɾek.to,diˈɾit.to,dʁwa,ˈʁɛ.tu,ˈɾɛk.tus
+round,ɾeˈdon.do,ɾoˈton.do,ʁɔ̃,ʁɨˈdõ.du,ɾoˈtun.dus
+sharp (as a knife),aˈɡu.do,afːiˈla.to,tʁɑ̃.ʃɑ̃,ɐfĩˈa.du,ˈa.ku.tus
+dull (as a knife),ˈɾo.mo,smusːaˈto,e.mu.se,ˈʁõ.bu,heˈbes
+smooth,ˈli.so,ˈli.ʃo,lis,ˈli.zu,ˈlae.wis
+wet,moˈxa.do,ˈbaɲ.ɲa.to,mu.je,moˈʎa.du,ˈu.wi.dus
+dry,ˈse.ko,ˈsek.ko,sɛk,ˈse.ku,ˈsik.kus
+correct,koˈrek.to,korːˈɾɛt.to,kɔ.ʁɛkt,koˈʁɛ.tu,korːˈɾɛk.tus
+near,θeɾˈka,viˈtʃi.no,pʁɔʃ,ˈpɛɾ.tu,ˈpɾɔ.pe
+far,ˈle.xos,lonˈta.no,lwɛ̃,ˈlõ.ʒɨ,ˈlɔŋ.ge
+right,deˈɾe.tʃa,ˈdɛs.tra,dʁwat,diˈɾej.tɐ,ˈdɛks.tɛɾ
+left,isˈkjeɾ.da,siˈnis.tra,ɡoʃ,esˈkɛɾ.dɐ,ˈsi.nis.tɛɾ
+at,en,a,a,ẽ,ad
+in,en,in,dɑ̃,ẽ,in
+with,kon,kon,a.vɛk,kõ,kum
+and,i,e,e,i,ɛt
+if,si,se,si,sɨ,si
+because,poɾˈke,pɛɾˈke,paʁ.sə.kə,poɾˈkɨ,ˈkwi.a
+name,ˈnom.bɾe,ˈno.me,nɔ̃,ˈno.mɨ,ˈno.mɛn
+six, ˈsejs, ˈsɛi, sis, ˈsɐjʃ, sɛks
+seven, ˈsje.te, ˈsɛt.te, sɛt, ˈsɛ.tɨ, ˈsɛp.tɛm
+eight, ˈo.tʃo, ˈɔt.to, ɥit, ˈoj.tu, ˈok.toː
+nine, ˈnwe.βe, ˈnɔ.ve, nœf, ˈnɔ.vɨ, ˈnɔ.vɛm
+ten, ˈdjeθ, ˈdjɛ.tʃi, dis, dɛʃ, ˈdɛ.kɛm
+eleven, ˈon.θe, ˈun.di.tʃi, ɔ̃z, ˈõ.zɨ, ˈun.de.kim
+twelve, ˈdo.θe, ˈdo.di.tʃi, duz, ˈdo.zɨ, ˈdu.o.de.kim
+twenty, ˈβejn.te, ˈven.ti, vɛ̃, ˈvĩ.tɨ, ˈwi.ɡin.ti
+thirty, ˈtɾejn.ta, ˈtɾen.ta, tʁɑ̃t, ˈtɾĩ.tɐ, ˈtɾi.ɡin.ta
+hundred, θjen, ˈtʃɛn.to, sɑ̃, sẽ, ˈkɛn.tum
+thousand, mil, ˈmil.le, mil, miɫ, ˈmil.le
+first, pɾiˈme.ɾo, ˈpɾi.mo, pʁə.mje, pɾiˈmej.ɾu, ˈpɾi.mus
+second, seˈɡun.do, seˈkon.do, sə.ɡɔ̃, sɨˈɡũ.du, seˈkun.dus
+third, teɾˈθe.ɾo, ˈtɛɾ.tso, tʁwa.zjɛm, tɛɾˈsej.ɾu, ˈtɛr.ti.us
+brother, eɾˈma.no, fraˈtɛl.lo, fʁɛʁ, iɾˈmɐ̃w̃, ˈfɾa.tɛr
+sister, eɾˈma.na, soˈɾɛl.la, sœʁ, iɾˈmɐ̃, soˈɾoɾ
+son, ˈi.xo, ˈfi.ʎo, fis, ˈfi.ʎu, ˈfi.li.us
+daughter, ˈi.xa, ˈfi.ʎa, fij, ˈfi.ʎɐ, ˈfi.li.a
+grandfather, aˈβwe.lo, ˈnɔn.no, ɡʁɑ̃.pɛʁ, ɐˈvɔ, ˈa.wus
+grandmother, aˈβwe.la, ˈnɔn.na, ɡʁɑ̃.mɛʁ, ɐˈvɔ, ˈa.wia
+uncle, ˈti.o, ˈdzi.o, ɔ̃kl, ˈti.u, paˈtɾu.us
+aunt, ˈti.a, ˈdzi.a, tɑ̃t, ˈti.ɐ, aˈmi.ta
+cousin, ˈpɾi.mo, kuˈʤi.no, ku.zɛ̃, pɾiˈmu, konsoˈbɾi.nus
+nephew, soˈβɾi.no, niˈpo.te, nə.vø, soˈbɾi.ɲu, ˈne.pos
+niece, soˈβɾi.na, niˈpo.te, njɛs, soˈbɾi.ɲɐ, ˈnep.tis
+friend, aˈmi.ɡo, aˈmi.ko, a.mi, ɐˈmi.ɡu, aˈmi.kus
+enemy, eneˈmi.ɡo, neˈmi.ko, ɛn.mi, ĩˈmi.ɡu, ˈin.i.mi.kus
+cat, ˈga.to, ˈgat.to, ʃa, ˈga.tu, ˈfe.lɛs
+horse, kaˈβa.ʎo, kaˈval.lo, ʃə.val, kɐˈva.lu, ˈe.kwus
+cow, ˈba.ka, ˈvak.ka, vaʃ, ˈva.kɐ, ˈbo.s
+pig, ˈθeɾ.do, ˈmajaːle, kɔ.ʃɔ̃, ˈpɔɾ.ku, ˈsuːs
+sheep, oˈβe.xa, ˈpɛ.ko.ɾa, mu.tɔ̃, oˈve.ʎɐ, ˈo.wis
+goat, ˈka.bɾa, ˈkap.ɾa, ʃɛvʁ, ˈka.bɾɐ, ˈka.pɛɾ
+chicken, ˈpo.ʎo, ˈpɔl.lo, pu.lɛ, ˈfɾɐ̃.ɡu, ˈgal.lus
+rooster, ˈga.ʎo, ˈgal.lo, kɔk, ˈga.lu, ˈgal.lus
+duck, ˈpa.to, ˈa.ne.tɾa, ka.naʁ, ˈpa.tu, ˈa.nas
+rabbit, koˈne.xo, koˈniʎ.ʎo, la.pɛ̃, koˈe.ʎu, kuˈni.ku.lus
+mouse, ɾaˈton, ˈto.po, su.ʁi, ʁɐˈtu, muːs
+donkey, ˈbur.ro, ˈa.si.no, ɑn, ˈbuɾ.u, ˈa.si.nus
+mule, ˈmu.la, ˈmu.lo, my.lɛ, ˈmu.lɐ, ˈmu.lus
+ox, ˈbwej, ˈbue, bœf, bɔj, bo.s
+bull, ˈto.ɾo, ˈto.ɾo, toʁo, ˈto.ɾu, ˈtau.ɾus
+lion, leˈon, leˈo.ne, ljɔ̃, leˈɐ̃w̃, leˈoː
+tiger, ˈti.ɣɾe, ˈti.ɡɾe, tiɡʁ, ˈti.ɡɾɨ, ˈtiɡ.ris
+bear, ˈo.so, ˈɔr.so, uʁs, ˈuɾ.su, ˈur.sus
+wolf, ˈlo.βo, ˈlu.po, lu, ˈlo.bu, ˈlu.pus
+fox, ˈθo.ro, ˈvɔl.pe, ʁə.naʁ, ʁɐˈpo.zɐ, ˈwul.pɛs
+deer, θjeɾ.βo, ˈtʃɛr.vo, sɛʁf, ˈve.a.du, ˈkɛr.wus
+elephant, eleˈfan.te, eleˈfan.te, e.le.fɑ̃, ɛlɨˈfɐ̃.tɨ, ˈe.le.fas
+monkey, ˈmo.no, ˈskim.mja, sɛ̃ʒ, ˈma.ka.ku, ˈsi.mi.a
+camel, kaˈme.ʎo, kamːˈɛl.lo, ʃa.mo, kɐˈme.lu, kaˈmɛ.lus
+leopard, leoˈpaɾ.do, leoˈpaɾ.do, le.o.paʁ, lɨɔˈpaɾ.du, leoˈpar.dus
+panther, panˈte.ɾa, panˈte.ɾa, pɑ̃.tɛʁ, pɐ̃ˈtɛ.ɾɐ, ˈpan.thɛ.ɾa
+zebra, ˈθe.bɾa, ˈdzeb.ɾa, zɛbʁ, ˈzɛ.bɾɐ, ˈe.kwus ˈkwag.ga
+giraffe, xiˈɾa.fa, ʤiˈɾaf.fa, ʒi.ʁaf, ʒiˈɾa.fɐ, ˈka.me.lo.paɾˈda.lis
+hippopotamus, ipopoˈta.mo, ipːoˈpɔ.ta.mo, i.pɔ.pɔ.tam, ipɔˈpɔ.tɐ.mu, hipːoˈpo.ta.mus
+rhinoceros, ɾinoθeˈɾon.te, ɾinoˈtʃɛ.ɾon.te, ʁi.nɔ.se.ʁɔs, ʁinɔsɨˈɾõ.tɨ, ɾiˈno.ke.ɾos
+buffalo, ˈbu.fa.lo, ˈbu.fa.lo, by.fl, ˈbu.fɐ.lu, ˈbu.ba.lus
+antelope, anˈti.lo.pe, anˈti.lo.pe, ɑ̃.ti.lɔp, ɐ̃ˈti.lu.pɨ, anˈti.lo.pe
+gazelle, gaθeˈla, ɡadːˈdzɛl.la, ɡa.zɛl, ɡɐˈzɛ.lɐ, ɡaˈzɛl.la
+kangaroo, kanɡuˈɾo, kanɡuˈɾu, kɑ̃.ɡu.ʁu, kɐ̃ɡuˈɾu, makˈɾo.pus
+koala, koˈa.la, ˈko.a.la, kɔ.a.la, kɔˈa.lɐ, phaskoˈlark.tos
+panda, ˈpan.da, ˈpan.da, pɑ̃.da, ˈpɐ̃.dɐ, aiˈlu.ɾo.po.da
+squirrel, aɾˈdi.ʎa, sˈkjat.to.lo, e.kə.ʁœj, ɨʃkiˈɫu, skiˈuː.ɾus
+hedgehog, eˈɾi.θo, ˈɾit.tʃo, e.ʁi.sɔ̃, oˈɾi.su, eɾiˈna.ke.us
+mole, ˈto.po, ˈtal.pa, top, ˈto.pɨ, ˈtal.pa
+bat, muɾθjeˈla.ɡo, ˈpiːpːisˈtrɛl.lo, ʃov.su.ʁi, moɾˈse.ɡu, ˈwɛs.pɛr.ti.li.oː
+bee, aˈβe.xa, ˈa.pe, a.bɛj, ɐˈbe.ʎɐ, ˈa.pis
+wasp, aˈβis.pa, ˈves.pa, ɡɛp, ˈvɛʃ.pɐ, ˈwɛs.pa
+fly, ˈmos.ka, ˈmos.ka, muʃ, ˈmos.kɐ, ˈmus.ka
+mosquito, mosˈki.to, dzan.dːˈza.ɾa, mus.tik, mɔʃˈki.tu, kuˈlɛks
+spider, aˈɾa.ɲa, ˈɾaɲ.ɲo, a.ʁɛ.ɲe, ɐˈɾɐ̃.ɲɐ, aˈɾa.nɛ.a
+ant, oɾˈmi.ɡa, forˈmi.ka, fuʁ.mi, fuɾˈmi.ɡɐ, forˈmi.ka
+butterfly, maɾiˈpo.sa, farˈfal.la, pa.pi.jɔ̃, bɔɾbɔˈle.tɐ, paˈpi.li.oː
+moth, poˈli.ʎa, ˈfal.le.na, mi.t, tɾɐˈse.ɾu, ˈti.nɛ.a
+beetle, eskaɾaˈβa.xo, skaɾaˈbɛɔ, ska.ʁa.be, ɨskɐɾɐˈve.ʎu, skaˈɾa.bae.us
+grasshopper, salˈta.mon.tes, kavalˈlɛt.ta, so.tə.ʁɛl, ɡɐfɐˈɲɔ.tu, loˈkus.ta
+cricket, ˈɡɾi.ʎo, ˈɡɾil.lo, ɡʁi.jɔ̃, ˈɡɾi.lu, ˈɡɾyl.lus
+cockroach, kukaˈɾa.tʃa, skaˈɾaf.fadːʒo, ka.faʁ, bɐɾɐˈtɐ, ˈblat.ta
+flea, ˈpul.ɣa, ˈpul.tʃe, pys, ˈpuɫ.ɡɐ, ˈpu.lɛks
+tick, ɡaˈra.pa.ta, dzekːa, tik, kɐɾˈɾɐ.tɐ, ˈɾi.ki.nus
+dragonfly, liˈβe.lu.la, liˈbɛl.lu.la, li.bɛ.lyl, liˈbɛ.lu.lɐ, liˈbɛl.lu.la
+whale, βaˈʎe.na, baˈlɛ.na, ba.lɛn, bɐˈlɛj.ɐ, baˈlae.na
+dolphin, delˈfin, delˈfi.no, dɔl.fɛ̃, ɡoɫˈfĩ.ɲu, delˈphi.nus
+shark, tibuˈɾon, skwaˈlo, ʁə.kɛ̃, tuˈbɐ̃ɾɐ̃w̃, ˈsɛ.la.kus
+seal, ˈfo.ka, ˈfo.ka, fɔk, ˈfɔ.kɐ, ˈpho.ka
+octopus, ˈpul.po, ˈpɔl.po, pjɛvʁ, ˈpɔl.vu, ˈpɔ.ly.pus
+squid, kalaˈmaɾ, kaˈla.ma.ɾo, kal.maʁ, lulɐ, loˈliː.ɡoː
+jellyfish, meˈdu.sa, meˈdu.za, me.dyz, ɐɫfɔˈɾɛ.kɐ, meˈduː.sa
+starfish, esˈtɾe.ʎa.de.ˈmaɾ, ˈstel.la.maˈɾi.na, e.twal.də.mɛʁ, esˈtɾe.lɐ.du.maɾ, asˈtɛ.ɾi.as
+crab, kanˈgɾe.xo, ˈgɾan.kjo, kʁab, kɐˈɾɐ̃.ɡe.ʒu, ˈkaŋ.kɛɾ
+lobster, lanˈgos.ta, aɾaˈɡos.ta, ɔ.maʁ, lɐɡɔʃˈtɐ, hoˈma.ɾus
+shrimp, kamaˈɾon, ɡamˈbe.ɾo, kʁə.vɛt, kɐmɐˈɾɐ̃w̃, ˈsquil.la
+oyster, ˈos.tɾa, ˈos.tɾi.ka, ɥitʁ, ˈɔʃ.tɾɐ, ˈɔs.tɾɛ.a
+mussel, mexiˈʎon, ˈkɔt.tso.la, mul, mɛʃiˈʎɐ̃w̃, ˈmy.ti.lus
+clam, alˈme.xa, ˈvɔŋ.ɡo.la, pa.luʁd, ɐˈmɛj.ʒoɐ, ˈkɔŋ.ka
+snail, kaɾaˈkol, ˈkjot.tʃo.la, ɛs.kaʁ.ɡo, kɐɾɐˈkɔł, koˈkle.a
+coral, koˈɾal, koˈɾalːo, kɔ.ʁaj, koˈɾał, koˈral.li.um
+sponge, esˈpon.xa, ˈspuɲ.ɲa, e.pɔ̃ʒ, esˈpõ.ʒɐ, ˈspoŋ.ɡi.a
+seaweed, alˈga, ˈal.ɡa, alɡ, ˈał.ɡɐ, ˈal.ɡa
+eel, anˈɡi.la, anˈɡwil.la, ɑ̃.ɡij, ẽˈɡi.ɐ, anˈɡwil.la
+ray, ˈra.ja, ˈɾad.dʒa, ʁɛ, ʁɐˈjɐ, ˈɾa.ja
+eagle, ˈa.ɣi.la, ˈa.kwi.la, ɛɡl, ˈa.ɡi.ɐ, ˈa.kwi.la
+hawk, alˈkon, falˈko.ne, fo.kɔ̃, fɐɫˈkɐ̃w̃, akˈki.pi.tɛɾ
+falcon, alˈkon, falˈko.ne, fo.kɔ̃, fɐɫˈkɐ̃w̃, ˈfal.koː
+owl, ˈbu.o, ˈɡu.fo, i.bu, koˈɾu.ʒɐ, ˈbu.boː
+crow, ˈkweɾ.βo, ˈkɔr.vo, kɔʁ.bo, ˈkoɾ.vu, ˈkoɾ.wus
+raven, ˈkweɾ.βo, ˈkoɾ.vo.imˈpe.ɾi.a.le, kɔʁ.bo, koɾˈvo, ˈkoɾ.wus ˈkoː.ɾaks
+magpie, urˈra.ka, ˈɡat.dza, pi, pɨɡɐ, ˈpi.ka
+sparrow, ɡoɾˈɾjon, pasˈsɛ.ɾo, mwa.no, pɐɾˈdał, ˈpasːɛɾ
+swallow, ɡolonˈdɾi.na, ɾonˈdi.ne, i.ʁɔ̃.dɛl, ɐ̃dɔˈɾi.ɲɐ, hiˈɾun.doː
+dove, paˈlo.ma, koˈlom.ba, kɔ.lɔ̃b, põˈbɐ, koˈlum.ba
+pigeon, piˈtʃon, pitːʃoˈne, pi.ʒɔ̃, põˈbu, koˈlum.ba
+parrot, loˈɾo, papːaˈgalːo, pɛʁ.ʁɔ.kɛ, pɐpɐˈɡaj.u, psitːaˈkus
+peacock, paˈβo ɾeal, paˈvo.ne, pɔ̃, pɐˈvɐ̃w̃, ˈpa.woː
+turkey, ˈpa.bo, takːiˈno, dɛ̃d, ˈpɛ.ɾu, meˈle.a.ɡɾis
+goose, ˈɡan.so, ˈo.ka, wa, ˈɡɐ̃.su, ˈan.sɛɾ
+swan, ˈθis.ne, ˈtʃiɲ.ɲo, siɲ, ˈsiz.nɨ, ˈɔ.loɾ
+crane, ˈɡɾu.a, ˈɡɾu, ɡʁy, ˈɡɾu, ɡɾuːs
+stork, θiˈgwe.ɲa, tʃiˈɡoɲ.ɲa, si.ɡɔɲ, siɡoˈɲɐ, kiˈkoː.ni.a
+heron, ɡaɾˈθa, aiˈɾo.ne, e.ʁɔ̃, ɡɐɾˈsɐ, aɾˈdɛ.a
+pelican, peliˈka.no, pelːiˈka.no, pe.li.kɑ̃, pɨliˈkɐ.nu, peleˈka.nus
+seagull, gaβiˈo.ta, ɡabːˈbja.no, mwɛt, ɡɐjˈvo.tɐ, ˈla.ɾus
+penguin, pinˈgwi.no, pinˈgwi.no, mɑ̃.ʃɔ, pĩˈɡwĩ, spheˈnis.kus
+ostrich, aβesˈtɾuθ, ˈstɾut.tso, o.tʁyʃ, ɐvɨʃˈtɾuʃ, ˈstɾu.thi.oː
+flamingo, flaˈmeŋ.ko, fenikːˈɔt.teɾo, fla.mɑ̃, flɐˈmĩ.ɡu, phoeniˈkop.te.ɾus
+woodpecker, ˈpa.xo.kaɾpinˈte.ɾo, ˈpik.kjo, pik, ˈpi.kɐ.paw, ˈpi.kus
+frog, ˈɾa.na, ˈɾa.na, ɡʁə.nuj, ʁɐ̃, ˈɾa.na
+toad, saˈpo, ˈɾo.spo, kʁa.po, sɐˈpu, ˈbu.foː
+turtle, toɾˈtu.ɣa, tartaˈɾu.ɡa, tɔʁ.ty, tɐɾtɐˈɾu.ɡɐ, tesˈtu.doː
+tortoise, toɾˈtu.ɣa, tartaˈɾu.ɡa, tɔʁ.ty, tɐɾtɐˈɾu.ɡɐ, tesˈtu.doː
+lizard, laˈɡaɾ.to, luˈtʃɛɾ.to.la, le.zaʁ, lɐˈɡaɾ.tu, laˈkɛɾ.ta
+iguana, iˈgwa.na, iˈɡwa.na, i.ɡwan, iˈɡwa.nɐ, iˈɡwa.na
+chameleon, kamaˈle.on, kaˈmɛ.le.ɔn.te, ka.me.le.ɔ̃, kɐmɨlɨˈɐ̃w̃, kaˈmae.le.oː
+crocodile, kokoˈdɾi.lo, kokːoˈdɾil.lo, kʁɔ.kɔ.dil, kɾɔkɔˈdi.lu, kɾoˈko.di.lus
+alligator, kaiˈman, alːiɡaˈto.ɾe, a.li.ɡa.tɔʁ, ʒɐkɐˈɾɛ, alːiˈɡa.toɾ
+cobra, ˈko.bɾa, ˈkɔb.ɾa, kɔb.ʁa, ˈkɔ.bɾɐ, ˈna.ja
+viper, ˈbi.βo.ɾa, ˈvi.pe.ɾa, vi.pɛʁ, ˈvi.bɔ.ɾɐ, ˈwi.pe.ɾa
+python, piˈton, piˈto.ne, pi.tɔ̃, piˈtɐ̃w̃, ˈpy.thoː
+rattlesnake, serˈpjen.te.de.kaskaˈβel, serˈpɛn.te.a.soˈnaʎ.ʎi, sɛʁ.pɑ̃.a.sɔ.nɛt, ˈkɐʃkɐˈvɛł, kɾoˈta.lus
+salamander, salaˈman.dɾa, salaˈman.dɾa, sa.la.mɑ̃dʁ, sɐlɐˈmɐ̃.dɾɐ, salaˈman.dɾa
+newt, tɾiˈton, tɾiˈto.ne, tʁi.tɔ̃, tɾiˈtɐ̃w̃, ˈtɾi.toː
+oak, ˈɾo.βle, ˈkweɾ.tʃa, ʃɛn, kɐɾˈva.ʎu, ˈkwɛr.kus
+pine, ˈpi.no, ˈpi.no, pɛ̃, ˈpi.ɲu, ˈpi.nus
+fir, aˈβe.to, aˈbɛ.te, sa.pɛ̃, ɐˈbɛ.tu, ˈa.bi.ɛs
+cedar, ˈθe.dɾo, ˈtʃɛd.ɾo, sɛdʁ, ˈsɛ.dɾu, ˈke.dɾus
+cypress, θiˈpɾes, tʃipˈɾɛsːo, si.pʁɛ, sipɾesˈte, kupˈɾɛsːus
+elm, ˈol.mo, ˈol.mo, ɔʁm, ˈuɫ.mu, ˈul.mus
+ash, ˈfɾes.no, ˈfɾasːi.no, fʁɛn, ˈfɾej.ʃu, ˈfɾak.si.nus
+beech, ˈa.ja, ˈfad.dʒo, ɛtʁ, ˈfaj.ɐ, ˈfa.ɡus
+willow, ˈsau.θe, ˈsa.li.tʃe, sɔl, ˈsaɫ.ɡej.ɾu, ˈsa.liks
+poplar, ˈa.la.mo, ˈpjɔpːo, pœ.plje, ˈtʃo.pu, ˈpo.pu.lus
+birch, ˈa.be.dul, ˈbɛt.tu.la, bu.lo, ˈbɛ.tu.lɐ, ˈbe.tul.la
+maple, ˈaɾ.θe, ˈa.tʃe.ɾo, e.ʁabl, ˈbɔɾ.du, ˈa.kɛɾ
+chestnut, kasˈta.ɲo, kasˈtaɲ.ɲo, ʃɑ.tɛ.ɲe, kɐʃˈtɐ.ɲej.ɾu, kasˈta.nɛ.a
+palm, ˈpal.ma, ˈpal.ma, pal.mje, ˈpaɫ.mɐ, ˈpal.ma
+olive, oˈli.βo, uˈli.vo, ɔ.li.vje, ɔliˈvej.ɾɐ, oˈle.a
+fig, iˈɡe.ɾa, ˈfi.ko, fi.ɡje, fiˈɡej.ɾɐ, ˈfi.kus
+vine, βið, ˈvi.te, viɲ, ˈvi.ɲɐ, ˈwi.tis
+bush, aɾˈβus.to, ˈtʃɛs.puʎ.ʎo, bɥi.sɔ̃, aɾˈbuʃ.tu, ˈfɾu.tɛks
+bramble, θaɾ.θa, ˈɾo.vo, ʁɔ̃s, sɐɾˈsɐ, ˈru.bus
+fern, eˈle.tʃo, ˈfɛl.tʃe, fu.ʒɛʁ, ˈfe.tu, ˈfi.liks
+moss, ˈmus.go, ˈmus.kjo, mus, ˈmus.ɡu, ˈmus.kus
+lichen, liˈken, ˈli.ke.ne, li.kɛ̃, liˈkẽ, ˈli.keːn
+mushroom, onˈgo, ˈfuŋ.ɡo, ʃɑ̃.pi.ɲɔ̃, koˈɡu.me.lu, ˈfuŋ.ɡus
+ivy, eˈdɾa, ˈɛd.dɛ.ɾa, ljɛʁ, ˈɛ.dɾɐ, ˈhe.de.ɾa
+cactus, ˈkak.tus, ˈkak.tus, kak.tys, ˈka.tu, ˈkak.tus
+apple, manˈθa.na, ˈme.la, pɔm, mɐˈsɐ̃, ˈma.lum
+pear, ˈpe.ɾa, ˈpe.ɾa, pwaʁ, ˈpe.ɾɐ, ˈpi.ɾum
+orange, naˈɾan.xa, aˈɾan.tʃa, ɔ.ʁɑ̃ʒ, lɐˈɾɐ̃.ʒɐ, auˈɾan.ti.um
+lemon, liˈmon, liˈmo.ne, si.tʁɔ̃, liˈmɐ̃w̃, ˈli.moː
+lime, ˈli.ma, ˈli.ma, si.tʁɔ̃.vɛʁ, ˈli.mɐ, ˈli.ma
+grapefruit, pomelo, pomˈpɛl.mo, pɑ̃.plə.mus, tõˈɾẽ.ʒɐ, kiˈtɾus ˈɡɾan.dis
+grape, ˈu.βa, ˈu.va, ʁɛ.zɛ̃, ˈu.vɐ, ˈu.wa
+cherry, θeˈɾe.θa, tʃiˈɛ.ʤa, sə.ʁiz, sɨˈɾe.ʒɐ, keˈɾa.sum
+plum, θiɾweˈla, ˈpɾuɲ.ɲa, pʁyn, ɐˈmej.ʃɐ, ˈpɾu.num
+peach, melokoˈton, ˈpɛs.ka, pɛʃ, ˈpɛ.sɨ.ɡu, ˈpɛɾ.si.ka
+apricot, alβaɾiˈko.ke, albiˈkɔk.ka, ab.ʁi.ko, ɐlpɛɾˈsi.ku, aɾmeˈni.a.ka
+nectarine, nekˈta.ɾi.na, pɛs.ka.noˈtʃe, bʁy.ɲɔ̃, nɨktɐˈɾi.nɐ, ˈpɛɾ.si.ka
+fig, ˈi.ɡo, ˈfi.ko, fiɡ, ˈfi.ɡu, ˈfi.kus
+date, ˈda.til, ˈdatːe.ɾo, dat, ˈtɐ.mɐ.ɾɐ, ˈpal.mu.la
+banana, ˈpla.ta.no, baˈna.na, ba.nan, bɐˈnɐ.nɐ, ˈmu.sa
+pineapple, piˈɲa, ˈa.na.nas, a.na.nɑs, ɐˈnɐ.naʃ, aˈna.nas
+coconut, ˈko.ko, ˈnɔt.tʃe.di.ˈko.ko, nwa.də.kɔ.kɔ, ˈko.ku, ˈko.kos
+mango, ˈmaŋ.ɡo, ˈmaŋ.ɡo, mɑ̃.ɡ, ˈmɐ̃.ɡɐ, ˈmaŋ.ɡi.fe.ɾa
+papaya, paˈpa.ja, paˈpa.ja, pa.paj, mɐˈmɐ̃w̃, kaˈɾi.ka
+avocado, aɡwaˈka.te, avoˈka.do, a.vɔ.ka, ɐbɐˈka.tɨ, ˈpɛɾ.sɛ.a
+kiwi, ˈki.wi, ˈki.wi, ki.wi, ˈki.wi, aktiˈni.di.a
+strawberry, ˈfɾe.sa, ˈfɾa.ɡo.la, fʁɛz, mɔˈɾɐ̃.ɡu, ˈfɾa.ɡum
+raspberry, fɾamˈbwe.sa, ˈlam.po.ne, fʁɑ̃.bwaz, fɾɐ̃ˈbu.e.zɐ, ˈɾu.bus iˈdae.us
+blackberry, ˈθaɾ.θa.mo.ɾa, ˈmo.ɾa, myʁ, ˈa.mo.ɾɐ, ˈmo.ɾum
+blueberry, aɾanˈda.no, mirˈtil.lo, mʁ.tij, miɾˈti.lu, wakːiˈni.um
+tomato, toˈma.te, pomoˈdo.ɾo, tɔ.mat, tɔˈma.tɨ, soˈla.num lykoˈpɛɾ.si.kum
+potato, paˈta.ta, paˈta.ta, pɔm.də.tɛʁ, bɐˈta.tɐ, soˈla.num tubeˈɾoː.sum
+carrot, θanaˈo.ɾja, kaˈɾo.ta, ka.ʁɔt, sɨˈnɔ.ɾɐ, ˈdau.kus
+onion, θeˈβo.ʎa, tʃiˈpɔlːa, ɔ.ɲɔ̃, sɨˈbo.lɐ, ˈkae.pa
+garlic, ˈa.xo, ˈaʎ.ʎo, aj, ˈa.ʎu, ˈal.li.um
+leek, ˈpwe.ro, ˈpɔrːo, pwa.ʁo, ɐɫu, ˈpoɾ.ɾum
+cabbage, ˈkol, ˈka.vo.lo, ʃu, koˈu.vɨ, ˈbɾasːi.ka
+lettuce, leˈtʃu.ɣa, latːuˈɡa, lɛ.ty, ɐɫˈfa.sɨ, lakˈtu.ka
+spinach, espiˈna.ka, spiˈna.tʃi, e.pi.naʁ, ɨʃpĩˈɐ.fɾɨʃ, spiˈna.ki.a
+broccoli, ˈbɾe.kol, ˈbɾɔkːo.lo, bʁɔ.kɔ.li, ˈbɾɔ.kɔ.lis, ˈbɾasːi.ka
+cauliflower, koliˈfloɾ, kavolˈfjo.ɾe, ʃu.flœʁ, koˈu.vi.flɔɾ, ˈbɾasːi.ka
+celery, ˈa.pjo, ˈse.da.no, sɛl.ʁi, ˈaɪ.pʊ, ˈa.pi.um
+asparagus, esˈpa.ra.ɣo, asˈpa.ɾa.ɡo, asːpɛʁʒ, ɨʃpɐɾɡu, asˈpa.ɾa.ɡus
+artichoke, alkaˈtʃo.fa, kaɾˈtʃɔf.fo, aʁ.ti.ʃo, ɐlkɐˈʃɔ.fɾɐ, kiˈna.ɾa
+pea, ɡiˈsan.te, piˈzɛlːo, pwa, ɛɾˈvi.ʎɐ, ˈpi.sum
+bean, xuˈdio, faˈʤɔ.lo, a.ʁi.ko, fɐjˈʒɐ̃w̃, ˈphaˈseː.o.lus
+lentil, lenˈte.xa, lenˈtik.kja, lɑ̃.tij, lẽˈti.ʎɐ, lɛns
+chickpea, ɡaɾˈβan.θo, ˈtʃɛ.tʃe, pwa.ʃiʃ, ɡɾɐ̃w̃.dɨˈbi.ku, ˈki.kɛɾ
+cucumber, peˈpi.no, tʃeˈtɾjo.lo, kɔ̃.kɔ̃bʁ, pɨˈpi.nu, kuˈku.mis
+zucchini, kalaβaˈθin, dzukːiˈno, kuʁ.ʒɛt, ɐbɔˈbɔ.ɾɐ, kuˈkuɾ.bi.ta
+pumpkin, kaˈla.βa.θa, ˈdzuk.ka, si.tʁuj, ɐˈbɔ.bɔ.ɾɐ, kuˈkuɾ.bi.ta
+eggplant, beɾenˈxe.na, melanˈdza.na, o.bɛʁ.ʒin, bɨɾĩˈʒe.lɐ, soˈla.num
+pepper, piˈmjen.to, pepeˈɾo.ne, pwa.vʁɔ̃, pĩˈmẽ.tɐ̃w̃, ˈpi.pɛɾ
+chili, ˈtʃi.le, pepeɾonˈtʃi.no, pi.mɑ̃, maˈla.ɡɛ.tɐ, kapˈsi.kum
+radish, ɾaˈβa.no, ˈɾa.va.nelːo, ʁa.di, ʁɐˈba.nu, ˈɾa.pha.nus
+corn, maiθ, ˈɡɾa.no.tuɾ.ko, ma.is, ˈmi.ʎu, ˈze.a
+wheat, tɾiˈɡo, ˈɡɾa.no, ble, ˈtɾi.ɡu, ˈtɾi.ti.kum
+barley, θeˈβa.da, ˈɔɾ.dzo, ɔʁʒ, sɨˈva.dɐ, ˈhoɾ.de.um
+oats, aˈβe.na, aˈve.na, a.vwan, ɐˈve.jɐ, aˈwe.na
+rice, aˈroθ, ˈɾi.zo, ʁi, ɐˈʁoʃ, oˈɾy.za
+rye, θenˈte.no, ˈse.ɡa.la, sɛɡl, sɨjˈɡał, seˈka.le
+millet, ˈmi.xo, ˈmiʎ.ʎo, mi.jɛ, miˈʎu, ˈmi.li.um
+sorghum, ˈsoɾ.ɡo, ˈsɔɾ.ɡo, sɔʁ.ɡo, ˈsoɾ.ɡu, ˈsoɾ.ɡum
+quinoa, ˈki.no.a, ˈkwi.no.a, ki.nwa, kiˈnɔ.ɐ, kenoˈpo.di.um
+soy, ˈso.xa, ˈsɔ.ja, sɔ.ja, ˈsɔ.jɐ, ˈɡly.ki.ne
+bread, pan, ˈpa.ne, pɛ̃, pɐ̃w̃, ˈpa.nis
+cake, pasˈtel, ˈtoɾ.ta, ɡa.to, ˈbɔ.lu, ˈplaˈkɛn.ta
+pie, paˈstel, toɾˈta, taʁt, ˈtoɾ.tɐ, ˈaɾ.toˈla.ɡa.num
+biscuit, ɡaˈʎe.ta, biskːˈɔt.to, bis.kɥi, bɔˈla.tʃɐ, biskːoˈk.tus
+cookie, ɡaˈʎe.ta, biskːˈɔt.to, bis.kɥi, bɔˈla.tʃɐ, biskːoˈk.tus
+pasta, ˈpas.ta, ˈpas.ta, pat, ˈmɐ.sɐ, ˈpas.ta
+pizza, ˈpi.θa, ˈpit.tsa, pid.za, ˈpi.zɐ, ˈpit.ta
+soup, ˈso.pa, ˈdzup.pa, sup, ˈso.pɐ, ˈjuːs
+salad, ensaˈla.da, insaˈla.ta, sa.lad, sɐˈla.dɐ, saˈla.ta
+sauce, ˈsal.sa, ˈsal.sa, sos, ˈmɔ.ʎu, ˈsal.sa
+gravy, ˈsal.sa, suˈɡo, ʒy, ˈmɔ.ʎu, ˈjuːs
+stew, ɡiˈsa.do, stuˈfa.to, ʁa.ɡu, ɡiˈza.du, ˈpul.men.tum
+roast, aˈsa.do, aˈrːos.to, ʁɔ.ti, ɐˈsa.du, asˈsum
+fry, fɾiˈtu.ɾa, fɾitːuˈɾa, fʁi.tyʁ, fɾiˈtu.ɾɐ, fɾikˈtu.ɾa
+grill, paɾiˈʎa.da, ɡɾiʎˈʎa.ta, ɡʁi.jad, ɡɾɛˈʎa.du, ˈkɾa.tis
+sandwich, bokaˈdi.ʎo, panːiˈno, sɑ̃d.witʃ, sɐ̃ˈdu.i.ʃɨ, ˈpa.nis
+hamburger, ambuɾˈɡe.sa, amˈbuɾ.ɡeɾ, ɑ̃.buʁ.ɡœʁ, ɐ̃ˈbuɾ.ɡɛɾ, ˈka.ɾo
+sausage, salˈtʃi.tʃa, salˈsitːʃa, so.sis, sɐɫˈsi.ʃɐ, ˈfaɾ.ki.men
+ham, xamon, proˈʃutːo, ʒɑ̃.bɔ̃, fiɐ̃ˈbɾɨ, ˈpeɾ.na
+bacon, beˈθi.no, ˈbe.kon, ba.kɔ̃, tɔˈsi.nu, ˈlaɾ.dum
+steak, filˈte.te, bisˈtɛkːa, stɛk, biˈfe, ˈfɾus.tum
+chop, tʃuˈle.ta, kostoˈlɛt.ta, kɔ.tlɛt, kɔʃtɨˈlɛ.tɐ, ˈkɔs.ta
+cutlet, eskaloˈpe, skalːˈɔp.pa, ɛs.ka.lɔp, eskaˈlɔ.pɨ, ˈfɾus.tum
+liver, ˈi.ɡa.do, ˈfe.ɡa.to, fwa, ˈfĩ.ɡɐ.du, ˈje.kuɾ
+kidney, ɾiˈɲon, ˈɾɔɲ.ɲo.ne, ʁɔ.ɲɔ̃, ʁĩ, ɾeːn
+tripe, kaˈʎos, ˈtrip.pa, tʁip, tɾiˈpɐʃ, ˈɔ.ma.sum
+tongue, ˈlen.gwa, ˈliŋ.gwa, lɑ̃ɡ, ˈlĩ.ɡwɐ, ˈliŋ.gwa
+brain, θeɾeˈβɾo, tʃerˈvɛlːo, sɛʁ.vo, sɨˈɾɛ.bɾu, keˈɾɛb.ɾum
+pork, ˈkaɾ.ne.de.ˈθeɾ.do, ˈkaɾ.ne.di.ˈmajaːle, pɔʁ, ˈkaɾ.nɨ.dɨ.ˈpɔɾ.ku, ˈka.ɾo ˈsuːs
+beef, ˈkaɾ.ne.de.ˈba.ka, ˈkaɾ.ne.di.ˈmandːzo, bœf, ˈkaɾ.nɨ.dɨ.ˈva.kɐ, ˈka.ɾo ˈbo.wis
+cheese, ˈke.so, ˈfoɾ.madːʒo, fʁɔ.maʒ, ˈkej.ʒu, ˈka.sɛ.us
+butter, manteˈki.ʎa, ˈbur.ɾo, bœʁ, mɐ̃ˈtɐj.ɡɐ, ˈbu.ty.ɾum
+milk, ˈle.tʃe, ˈlatːe, lɛ, ˈlɐj.tɨ, lak
+cream, ˈna.ta, ˈpan.na, kʁɛm, ˈna.tɐ, ˈkɾe.moɾ
+yogurt, joˈɡuɾ, ˈjɔ.ɡuɾt, ja.uʁt, joˈɡuɾ.tɨ, ˈlak ˈfɛɾ.mɛn.ta.tum
+ice cream, eˈla.do, ʤeˈla.to, ɡlas, ʒɨˈla.du, ɡeˈla.tum
+honey, ˈmjel, ˈmjɛ.le, mjɛl, mɛɫ, mɛl
+sugar, aˈθu.kaɾ, ˈdzuk.ke.ɾo, sykʁ, ɐˈsu.kɐɾ, sakːˈka.ɾum
+salt, sal, ˈsa.le, sɛl, sal, sal
+pepper, piˈmjen.ta, ˈpe.pe, pwavʁ, pĩˈmẽ.tɐ, ˈpi.pɛɾ
+mustard, mosˈta.θa, seˈna.pe, mu.taʁd, mɔʃˈtaɾ.dɐ, siˈna.pi
+vinegar, βiˈna.ɣɾe, aˈtʃe.to, vi.nɛɡʁ, viˈna.ɡɾɨ, aˈke.tum
+oil, aˈθej.te, ˈɔ.ljo, ɥil, ˈɔ.ljʊ, ˈo.lɛ.um
+olive oil, aˈθej.te.de.oˈli.βa, ˈɔ.ljo.doˈli.va, ɥil.dɔ.liv, ˈɔ.ljʊ.dɨ.ɔˈli.vɐ, ˈo.lɛ.um oˈli.wae
+fat, ˈgɾa.sa, ˈgɾasːo, ɡʁɛs, ɡɔɾˈdu.ɾɐ, ˈa.dɛps
+lard, manˈte.ka, ˈstɾut.to, sɛ̃.du, bɐˈɲɐ, ˈlaɾ.dum
+mayonnaise, majoˈne.sa, majoˈnɛ.ze, ma.jɔ.nɛz, mɐjoˈne.zɨ, ˈem.ba ˈo.wɔ.ɾum
+ketchup, ˈket.tʃup, ˈkɛ.tʃap, kɛ.tʃœp, ˈkɛ.tʃa.pɨ, ˈin.ti.ŋk.tus
+jam, meɾmeˈla.da, marmeˈlːa.ta, kɔ̃.fi.tyʁ, dɔˈsɨ, ˈdul.ki.a
+marmalade, meɾmeˈla.da, marmeˈlːa.ta, maʁ.mə.lad, maɾmɨˈla.dɐ, meliˈmeː.lum
+wine, ˈbi.no, ˈvi.no, vɛ̃, ˈvi.ɲu, ˈwi.num
+beer, θeɾˈβe.θa, ˈbiɾ.ɾa, bjɛʁ, sɛɾˈve.ʒɐ, ˈke.ɾe.wi.si.a
+cider, ˈsi.dɾa, ˈsidɾo, sidʁ, ˈsi.dɾɐ, ˈsi.ke.ɾa
+liquor, liˈkoɾ, liˈkwo.ɾe, li.kœʁ, liˈkoɾ, liˈkwoɾ
+brandy, ˈbɾan.di, ˈbɾɛn.di, kɔ.ɲak, ˈbɾɐ̃.di, ˈwi.num ˈus.tum
+whiskey, ˈwis.ki, ˈwis.ki, wis.ki, ˈwis.ki, ˈa.kwa ˈwi.tae
+vodka, ˈβod.ka, ˈvɔd.ka, vɔd.ka, ˈvɔ.dkɐ, ˈa.kwa ˈaɾ.dɛns
+rum, ɾon, ɾum, ʁɔm, ʁũ, ˈsak.ka.ɾi ˈspi.ɾi.tus
+gin, xinˈe.βɾa, ʤin, ʒin, ʒĩ, juˈni.pe.ɾi ˈspi.ɾi.tus
+tequila, teˈki.la, teˈki.la, te.ki.la, tɨˈki.lɐ, aˈɡa.we ˈspi.ɾi.tus
+champagne, tʃamˈpaɲ, ʃamˈpaɲ.ɲa, ʃɑ̃.paɲ, ʃɐ̃ˈpɐ.ɲɨ, ˈwi.num kampaˈni.ae
+coffee, kaˈfe, kafːˈfɛ, ka.fe, kɐˈfɛ, kaˈfɛ.a
+tea, te, te, te, ʃa, ˈte.a
+chocolate, tʃokoˈla.te, tʃokːoˈla.to, ʃɔ.kɔ.la, ʃukoˈla.tɨ, tʃokoˈlaː.ta
+cocoa, kaˈka.o, kaˈka.o, ka.ka.o, kɐˈkaw, kaˈka.o
+juice, ˈθu.mo, ˈsuk.ko, ʒy, ˈsu.mu, ˈsuː.kus
+soda, ɡaseˈo.sa, ɡadːzoˈza, sɔ.da, ʁɨfɾiʒɨˈɾɐ̃.tɨ, ˈa.kwa ɡaˈsoː.sa
+lemonade, limoˈna.da, limoˈna.ta, li.mɔ.nad, limɔˈna.dɐ, ˈli.moː ˈpɔ.ti.oː
+smoothie, baˈti.do, fɾulːaˈto, smu.ti, smuˈti, ˈfɾuk.tuːs ˈkɾasːus
+milkshake, baˈti.do.de.ˈle.tʃe, fɾapːˈpe, milk.ʃɛk, ʃɛjk, lakˈtiːs ˈkɾasːus
+house, ˈka.sa, ˈka.za, mɛ.zɔ̃, ˈka.zɐ, ˈdo.mus
+home, oˈɡaɾ, ˈka.za, fwa.je, lɐɾ, ˈdo.mus
+room, aβitaˈθjon, ˈstan.tsa, pjɛs, kwɐɾˈtu, kuˈbi.ku.lum
+wall, paˈɾeð, muˈɾo, myʁ, pɐˈɾɛ.dɨ, ˈmu.ɾus
+roof, teˈxa.do, ˈtɛt.to, twa, teˈʎa.du, ˈtɛk.tum
+floor, ˈswe.lo, paviˈmɛn.to, sɔl, ʃɐ̃w̃, ˈpa.wi.mɛn.tum
+ceiling, teˈtʃo, sofːˈfit.to, pla.fɔ̃, tɛ.tu, laˈkuː.naɾ
+door, ˈpweɾ.ta, ˈpɔɾ.ta, pɔʁt, ˈpɔɾ.tɐ, ˈfɔ.ɾis
+window, benˈta.na, fineˈstɾa, fə.nɛtʁ, ʒɐˈne.lɐ, feˈnɛs.tɾa
+stairs, eskaˈle.ɾa, ˈska.la, ɛs.ka.lje, esˈka.dɐ, ˈska.la
+chimney, tʃimeˈne.a, kaˈmiː.no, ʃə.mi.ne, ʃɐmiˈnɛ, kaˈmi.nus
+kitchen, koˈθi.na, kuˈtʃi.na, kɥi.zin, kɔˈzi.ɲɐ, kuˈli.na
+bathroom, ˈba.ɲo, ˈbaɲ.ɲo, sal.də.bɛ̃, ˈkɐ.zɐ.dɨ.ˈbɐ.ɲu, laˈwa.tɾi.na
+bedroom, doɾmiˈto.ɾjo, ˈka.me.ɾa.da.ˈlɛt.to, ʃɑ̃bʁ, kwɐɾˈtu.dɨ.doɾˈmiɾ, kubiˈku.lum
+living room, saˈla, ˈsa.la, sa.lɔ̃, ˈsa.lɐ, ˈa.tɾi.um
+dining room, komeˈdoɾ, ˈsa.la.da.ˈpɾan.dzo, sal.a.mɑ̃.ʒe, sɐˈlɐ.dɨ.ʒɐˈtaɾ, tɾiˈkli.ni.um
+hall, paˈsi.ʎo, koɾɾiˈdo.jo, ku.lwaʁ, koʁɨˈdoɾ, ˈwɛs.ti.bu.lum
+balcony, balˈkon, balˈko.ne, bal.kɔ̃, vɐɾɐ̃ˈdɐ, ˈpul.pi.tum
+garage, ɡaˈɾa.xe, ɡaˈɾaʤ, ɡa.ʁaʒ, ɡɐˈɾa.ʒẽ, ˈau.to.moˈbi.li ˈɾe.kɛp.taː.ku.lum
+garden, xaɾˈdin, ʤaɾˈdi.no, ʒaʁ.dɛ̃, ʒɐɾˈdĩ, ˈhoɾ.tus
+yard, ˈpa.tjo, koɾˈti.le, kuʁ, pɐˈti.u, ˈa.ɾɛ.a
+fence, ˈβaʎ.ʎa, ɾeˈtʃin.to, klɔ.tyʁ, ˈse.bɨ, ˈsae.pes
+gate, poɾˈton, kanˈtʃɛlːo, pɔʁ.taj, pɔɾˈtɐ̃w̃, ˈjan.wa
+table, ˈme.sa, ˈta.vo.la, tabl, ˈme.zɐ, ˈmɛn.sa
+chair, ˈsi.ʎa, ˈse.dja, ʃɛz, kɐˈdej.ɾɐ, ˈsɛl.la
+bed, ˈka.ma, ˈlɛt.to, li, ˈka.mɐ, ˈlɛk.tus
+sofa, soˈfa, diˈva.no, ka.na.pe, soˈfa, ˈlɛk.tu.lus
+armchair, siˈʎon, polˈtɾo.na, fɔ.tœj, pɔɫˈtɾo.nɐ, ˈsɛl.la
+bench, ˈban.ko, ˈpan.ka, bɑ̃k, ˈbɐ̃.ku, ˈsub.sɛl.li.um
+stool, taβuˈɾe.te, sɡaˈbɛlːo, ta.bu.ʁɛ, bɐ̃ˈkɨ.ɲu, ˈskam.num
+cupboard, aɾˈma.ɾjo, aɾˈma.djo, plakaʁ, ɐɾˈma.ɾju, aɾˈma.ɾi.um
+shelf, esˈtan.te, skaˈfːa.le, e.taʒɛʁ, pɾɐtɨˈlej.ɾɐ, ˈplutɛus
+drawer, kaˈxon, kasːˈsɛt.to, ti.ʁwaʁ, ɡɐˈvɛ.tɐ, ˈlɔ.ku.lus
+wardrobe, ɾoˈpe.ɾo, ɡwaɾdaˈɾɔ.ba, aʁ.mwaʁ, ɡwɐɾdɐˈʁo.pɐ, wɛstiˈaː.ɾi.um
+desk, esˈkɾi.to.ɾjo, skɾivaˈni.a, by.ʁo, ɨskɾiˈva.ɲi.ɲɐ, ˈsɾip.toː.ɾi.um
+mirror, esˈpe.xo, ˈspɛkːjo, mi.ʁwaʁ, ɨʃˈpe.ʎu, ˈspɛ.ku.lum
+lamp, ˈlam.pa.ɾa, lamˈpa.da, lɑ̃p, lɐ̃ˈpɐ.dɐ, ˈlam.pas
+candle, ˈbe.la, ˈtʃɛ.ɾa, buʒi, ˈve.lɐ, kanˈdɛ.la
+curtain, koɾˈti.na, tenˈda, ʁi.do, kɔɾˈti.nɐ, ˈwe.lum
+carpet, alˈfom.bɾa, tapːˈpe.to, ta.pi, tɐˈpe.tɨ, ˈstɾa.ɡu.lum
+plate, ˈpla.to, ˈpjatːo, a.sjɛt, ˈpɾa.tu, ˈpatɛɾ
+bowl, ˈβol, ˈsko.de.la, bɔl, tiˈɡe.lɐ, ˈska.pha
+cup, ˈta.θa, ˈtadːza, tas, ˈʃa.vɨ.nɐ, ˈka.lix
+glass, ˈβa.so, bikːˈkjɛ.ɾe, vɛʁ, ˈkɔ.pu, ˈka.lix
+bottle, boˈte.ʎa, botˈtiʎ.ʎa, bu.tɛj, ɡɐɾˈɾɐ.fɐ, laˈɡɛ.na
+jar, taˈro, baˈɾat.to.lo, pɔ, põˈtɨ, ˈoɾ.ke.us
+pot, oʎa, ˈpɛɲ.ɲo.la, kaʁ.sɔl, pɐˈne.lɐ, ˈoɫ.la
+pan, saɾˈten, ˈpɛn.to.la, pwɛl, fɾiʒiˈdej.ɾɐ, ˈpatɛɾ
+knife, kutʃiˈʎo, kolˈtɛlːo, ku.to, fɐˈkɐ, ˈkul.tɛɾ
+fork, teneˈdoɾ, forˈkɛt.ta, fuʁ.ʃɛt, ɡɐɾˈfu, ˈfuɾ.ka
+spoon, kutʃaɾa, kukːˈkja.jo, kɥi.jɛʁ, koˈʎɛɾ, koˈkle.aɾ
+napkin, serβiˈʎe.ta, tovːaʎˈʎɔ.lo, sɛʁ.vjɛt, ɡwɐɾdɐˈna.pu, ˈmap.pa
+tablecloth, manˈtel, toˈvaʎ.ʎa, nap, toˈa.ʎɐ.dɨ.ˈme.zɐ, ˈtɔ.ɾa.li.a
+oven, ˈoɾ.no, ˈfoɾ.no, fuʁ, ˈfoɾ.nu, ˈfoɾ.naks
+stove, koˈθi.na, foɾˈnɛlːo, kɥi.zi.njɛʁ, fuɡɐ̃w̃, ˈfɔ.kus
+refrigerator, neβeɾa, fɾiɡoˈɾi.feɾo, fʁi.ʒi.de, fɾiɡoˈɾi.fi.ku, ˈfɾi.ɡus
+freezer, konxelaˈdoɾ, konʤelaˈto.ɾe, kɔ̃.ʒe.la.tœʁ, kõʒɨlɐˈdoɾ, ˈɡla.ki.es
+sink, fɾeɣaˈde.ɾo, akːˈkwa.jo, e.vje, lɐvɐˈtɔ.ɾju, laˈwa.kɾum
+faucet, ɡɾiˈfo, ɾubiˈnɛt.to, ʁɔ.bi.nɛ, tɔɾˈnej.ɾɐ, ˈfi.stu.la
+kettle, teˈte.ɾa, bolːiˈto.ɾe, bu.waʁ, ʃɐˈlej.ɾɐ, ˈa.hɛ.num
+clothes, ˈɾo.pa, ˈves.ti.ti, vɛ.tmɑ̃, ˈʁo.pɐ, ˈwɛs.tis
+shirt, kaˈmi.sa, kaˈmi.tʃa, ʃə.miz, kɐˈmi.zɐ, ˈtuni.ka
+blouse, ˈblu.sa, kamiˈtʃɛt.ta, tʃə.mi.zje, ˈblu.zɐ, ˈtuni.ka
+pants, pantaˈlo.nes, panˈta.lo.ni, pɑ̃.ta.lɔ̃, kɐɫˈsɐʃ, ˈbɾa.kae
+trousers, pantaˈlo.nes, panˈta.lo.ni, pɑ̃.ta.lɔ̃, kɐɫˈsɐʃ, ˈbɾa.kae
+dress, βesˈti.do, ˈves.ti.to, ʁɔb, vesˈti.du, ˈwɛs.tis
+skirt, ˈfal.da, ˈɡɔnːa, ʒyp, ˈsaj.ɐ, ˈtuˈni.ka
+coat, aˈbɾi.ɣo, kapːˈɔt.to, mɑ̃.to, kɐˈza.ku, ˈpal.li.um
+jacket, tʃaˈke.ta, ʤakːˈɛt.ta, vɛst, kɐˈza.ku, ˈpal.li.um
+sweater, xeɾˈsej, malːˈʎɔ.ne, pul, kaˈzɐ.ku, ˈtuˈni.ka
+pullover, xeɾˈsej, malːˈʎɔ.ne, pul.ɔ.vɛʁ, puˈlɔ.vɛɾ, ˈtuˈni.ka
+cardigan, kaɾdiˈɡan, kardiˈɡan, kaʁ.di.ɡɑ̃, kɐsɐku.dɨˈla, ˈwɛs.tis
+tie, koɾˈβa.ta, kɾaˈvatːa, kʁa.vat, ɡɾɐˈva.tɐ, ˈfɔ.ka.le
+scarf, βuˈfan.da, ˈskar.pa, e.ʃaʁp, kɐˈʃɐ.kɔł, ˈfɔ.ka.le
