@@ -1,0 +1,130 @@
+{
+  "config": {
+    "data": "data/vocab-full-ipa.csv",
+    "train_split": 0.7,
+    "val_split": 0.15,
+    "embed_size": 96,
+    "hidden_size": 192,
+    "num_layers": 2,
+    "dropout": 0.3,
+    "epochs": 50,
+    "batch_size": 16,
+    "lr": 0.001,
+    "patience": 15,
+    "tf_initial": 0.95,
+    "tf_final": 0.6,
+    "tf_decay": 40,
+    "seed": 42,
+    "output_name": "latin_full",
+    "preset": "medium"
+  },
+  "dataset_size": 3737,
+  "training_size": 2615,
+  "phoneme_accuracy": 0.17263483642793986,
+  "sequence_accuracy": 0.0,
+  "avg_edit_distance": 6.1761565836298935,
+  "best_epoch": 0,
+  "final_val_loss": 2.749764060974121,
+  "predictions": [
+    {
+      "concept": "extinct",
+      "predicted": "p \u025b n t \u026a t \u026a s \u028a s",
+      "actual": "\u025b k s s t \u026a \u014b k t \u028a m"
+    },
+    {
+      "concept": "cost",
+      "predicted": "p a r \u026a \u028a s \u028a",
+      "actual": "s \u028a m p t \u028a s"
+    },
+    {
+      "concept": "properly",
+      "predicted": "p \u025b r \u026a t \u028a s",
+      "actual": "p r \u0254 p r \u026a \u025b"
+    },
+    {
+      "concept": "um",
+      "predicted": "p \u025b r",
+      "actual": "\u028a m"
+    },
+    {
+      "concept": "i am ashamed",
+      "predicted": "p \u025b r \u025b r \u026a \u0254",
+      "actual": "\u025b r \u028a b \u025b s k \u0254"
+    },
+    {
+      "concept": "judgment",
+      "predicted": "p \u025b r \u026a t \u026a s",
+      "actual": "j \u028a d \u026a k \u026a \u028a m"
+    },
+    {
+      "concept": "love",
+      "predicted": "p a r \u026a \u028a",
+      "actual": "a m \u0254 r"
+    },
+    {
+      "concept": "safe",
+      "predicted": "p \u025b r \u026a s \u028a s",
+      "actual": "s \u025b k \u028a r \u028a s"
+    },
+    {
+      "concept": "i cut",
+      "predicted": "p \u025b r \u026a \u0254",
+      "actual": "t \u0254 n d \u025b \u0254"
+    },
+    {
+      "concept": "question",
+      "predicted": "p \u025b n \u026a t \u026a s",
+      "actual": "kw \u025b s t \u026a \u0254"
+    },
+    {
+      "concept": "forty",
+      "predicted": "a r a r \u026a \u028a s \u028a s",
+      "actual": "kw a d r a \u0261 \u026a n t a"
+    },
+    {
+      "concept": "sad",
+      "predicted": "p \u025b r \u026a t \u028a s \u028a s",
+      "actual": "k \u0254 n t r \u026a s t \u0254"
+    },
+    {
+      "concept": "wet",
+      "predicted": "a r a s \u028a s",
+      "actual": "\u026a n f \u025b k t \u028a m"
+    },
+    {
+      "concept": "lie down",
+      "predicted": "p \u025b r \u026a t \u026a s",
+      "actual": "d \u025b k \u028a m b \u0254"
+    },
+    {
+      "concept": "forehead",
+      "predicted": "p \u025b r \u026a t \u028a",
+      "actual": "f r \u0254 n s"
+    },
+    {
+      "concept": "sweetness",
+      "predicted": "p \u025b r \u026a t \u028a s \u028a s \u028a s",
+      "actual": "d \u028a l k \u026a t \u028a d \u026a n \u026a s"
+    },
+    {
+      "concept": "trample",
+      "predicted": "a l a l a s \u028a s",
+      "actual": "k \u0254 \u014b k \u028a l k \u0254"
+    },
+    {
+      "concept": "covered",
+      "predicted": "p \u025b r \u026a t \u028a s \u028a s",
+      "actual": "k \u0254 n t \u025b k t \u028a m"
+    },
+    {
+      "concept": "hay",
+      "predicted": "p \u025b n \u026a s",
+      "actual": "f \u025b n \u028a m"
+    },
+    {
+      "concept": "hay",
+      "predicted": "p \u025b n \u026a s",
+      "actual": "f a \u026a n \u028a m"
+    }
+  ]
+}
