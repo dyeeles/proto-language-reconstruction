@@ -1,0 +1,148 @@
+{
+  "config": {
+    "data": "data/vocab-ipa.csv",
+    "embed_size": 96,
+    "hidden_size": 192,
+    "num_heads": 4,
+    "dropout": 0.2,
+    "batch_size": 32,
+    "epochs": 300,
+    "lr": 0.002,
+    "patience": 20,
+    "tf_ratio": 0.9,
+    "seed": 42,
+    "output_name": "improved"
+  },
+  "num_sources": 4,
+  "source_languages": [
+    "spanish",
+    "portuguese",
+    "french",
+    "italian"
+  ],
+  "phoneme_accuracy": 0.23772151898734178,
+  "sequence_accuracy": 0.014457831325301205,
+  "avg_edit_distance": 13.44578313253012,
+  "predictions": [
+    {
+      "concept": "n08304895",
+      "predicted": "n \u02c8 \u0254 k \u026a \u0254 \u02c8 \u0254 n \u026a \u02c8 \u026a n \u028a s \u02c8 \u026a n \u026a",
+      "actual": "\u02c8 \u028a n \u026a \u0254",
+      "correct": false
+    },
+    {
+      "concept": "n01861778",
+      "predicted": "m \u02c8 a m m a m a s",
+      "actual": "m a m m \u02c8 a l \u026a a",
+      "correct": false
+    },
+    {
+      "concept": "n14483917",
+      "predicted": "k \u02c8 a n t \u026a \u0254",
+      "actual": "p \u0254 s s \u026a b \u02c8 \u026a l \u026a t a s",
+      "correct": false
+    },
+    {
+      "concept": "n06332919",
+      "predicted": "k \u0254 l \u02c8 a t \u026a w \u028a s \u028a s \u02c8 a t \u026a w \u028a s \u028a s \u02c8 a t \u026a w \u028a s \u028a s \u02c8 a t \u026a w \u028a s \u028a s \u02c8 a t",
+      "actual": "k \u02c8 a s \u028a s l \u02c8 \u0254 k a l \u026a s",
+      "correct": false
+    },
+    {
+      "concept": "n14806333",
+      "predicted": "k a l \u026a k \u02c8 a d \u026a \u0254 l a",
+      "actual": "k a l k \u025b d \u02c8 \u0254 n \u026a \u028a s",
+      "correct": false
+    },
+    {
+      "concept": "n04960729",
+      "predicted": "p \u02c8 a n \u028a s",
+      "actual": "\u02c8 a l b \u028a s",
+      "correct": false
+    },
+    {
+      "concept": "n10399491",
+      "predicted": "w \u02c8 \u026a \u0261 r a \u025b \u02c8 \u025b n \u025b",
+      "actual": "p \u02c8 a r \u025b n s",
+      "correct": false
+    },
+    {
+      "concept": "n13125117",
+      "predicted": "\u02c8 a r \u026a k a \u02c8 a r \u026a \u02c8 a r \u026a \u02c8 a r \u026a",
+      "actual": "r \u02c8 a d \u026a k s",
+      "correct": false
+    },
+    {
+      "concept": "n05121418",
+      "predicted": "n \u02c8 \u028a m \u025b r \u028a s \u028a s \u028a s \u028a s \u028a s \u028a s \u028a s \u028a s",
+      "actual": "n \u02c8 \u028a m \u025b r \u0254",
+      "correct": false
+    },
+    {
+      "concept": "n06073494",
+      "predicted": "\u0254 r t \u0254 l \u02c8 \u0254 \u0261 \u026a a \u0254 \u0261 \u0254 \u0254 \u0261 \u0254 \u02c8 \u0254 \u0261 \u026a a \u0254 \u0254 \u0254 \u0261 \u0254 \u02c8 \u0254 \u0261 \u026a a \u0254 \u0254",
+      "actual": "\u0254 r n \u026a t \u02b0 \u0254 l \u02c8 \u0254 \u0261 \u026a a",
+      "correct": false
+    },
+    {
+      "concept": "n14793533",
+      "predicted": "f \u02c8 \u0254 p \u025b r \u02c8 \u0254 p \u026a \u02c8 \u0254 p \u026a \u02c8 \u0254 p \u026a",
+      "actual": "f \u02c8 \u028a l \u026a \u0261 \u0254",
+      "correct": false
+    },
+    {
+      "concept": "n05054130",
+      "predicted": "k \u0254 s t \u02c8 \u025b n t \u026a s \u025b s \u025b s \u028a s s s \u025b s \u02c8 a s t \u026a s a s \u025b s",
+      "actual": "k \u0254 n t \u026a n \u02c8 \u028a \u026a t a s",
+      "correct": false
+    },
+    {
+      "concept": "n08565701",
+      "predicted": "l \u02c8 a r \u028a s",
+      "actual": "m \u02c8 a r \u0261 \u0254",
+      "correct": false
+    },
+    {
+      "concept": "a01644541",
+      "predicted": "m \u02c8 a n t \u028a s",
+      "actual": "a d \u02c8 \u028a l t \u028a s",
+      "correct": false
+    },
+    {
+      "concept": "n15142568",
+      "predicted": "p \u025b r \u02c8 \u025b p \u026a \u028a m",
+      "actual": "p \u028a \u025b r p \u02c8 \u025b r \u026a \u028a m",
+      "correct": false
+    },
+    {
+      "concept": "n02068974",
+      "predicted": "d \u02c8 \u026a l l \u026a n d \u02c8 \u025b n d \u026a",
+      "actual": "d \u02c8 \u025b l p \u02b0 \u026a n \u028a s",
+      "correct": false
+    },
+    {
+      "concept": "n07127006",
+      "predicted": "r \u02c8 a t \u026a a a a a a a a a a a a a a a a a",
+      "actual": "r \u02c8 \u026a s \u028a s",
+      "correct": false
+    },
+    {
+      "concept": "n02437482",
+      "predicted": "k \u02c8 a m \u025b k s \u025b n \u028a s \u02c8 \u025b n \u028a s",
+      "actual": "k \u02c8 a m \u025b l \u028a s b a k t r \u02c8 \u026a a n \u028a s",
+      "correct": false
+    },
+    {
+      "concept": "n06320569",
+      "predicted": "k \u02c8 a r b \u028a s \u02c8 \u025b r b \u028a s",
+      "actual": "w \u02c8 \u025b r b \u028a m",
+      "correct": false
+    },
+    {
+      "concept": "n04105893",
+      "predicted": "\u02c8 a b \u0254 l \u028a s \u028a s \u02c8 a n \u026a a a",
+      "actual": "k \u02c8 a m \u025b r a",
+      "correct": false
+    }
+  ]
+}
